@@ -1,0 +1,19 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+
+}
+.btn{
+    width: 150px;
+    /* height: 35px;*/
+    background-color: transparent;
+    border: 1px solid gray;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+.btn:hover{
+    background-color: rgb(29, 28, 28);
+    
+}
